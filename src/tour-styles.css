@@ -1,0 +1,125 @@
+/* tour-styles.css */
+
+/* Driver.js Customization - Clean, Modern, "Google-like" */
+.driver-popover.driverjs-theme {
+    background-color: #ffffff;
+    /* Default fallback */
+    background-color: var(--card, #ffffff);
+    color: #000000;
+    color: var(--card-foreground, #000000);
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05), 0 0 0 1px rgba(0, 0, 0, 0.05);
+    /* Elevation */
+    padding: 20px;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: var(--font-sans, ui-sans-serif);
+    min-width: 320px;
+    max-width: 400px;
+    z-index: 100000 !important;
+}
+
+/* Dark mode support if css variables are not present */
+@media (prefers-color-scheme: dark) {
+    .driver-popover.driverjs-theme {
+        background-color: #1a1a1a;
+        color: #ffffff;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+    }
+}
+
+.driver-popover.driverjs-theme .driver-popover-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.driver-popover.driverjs-theme .driver-popover-description {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+    opacity: 0.9;
+}
+
+.driver-popover.driverjs-theme .driver-popover-footer {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* Buttons */
+.driver-popover.driverjs-theme button {
+    border-radius: 9999px;
+    /* Pill shape */
+    padding: 8px 16px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+/* Next / Finish Button */
+.driver-popover.driverjs-theme button.driver-popover-next-btn {
+    background-color: #2563eb;
+    /* Blue-600 */
+    background-color: var(--primary, #2563eb);
+    color: white;
+    color: var(--primary-foreground, white);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.driver-popover.driverjs-theme button.driver-popover-next-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+/* Prev Button */
+.driver-popover.driverjs-theme button.driver-popover-prev-btn {
+    background-color: transparent;
+    color: #64748b;
+    /* Slate-500 */
+    color: var(--muted-foreground, #64748b);
+}
+
+.driver-popover.driverjs-theme button.driver-popover-prev-btn:hover {
+    color: #0f172a;
+    /* Slate-900 */
+    color: var(--foreground, #0f172a);
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Close Button */
+.driver-popover.driverjs-theme button.driver-popover-close-btn {
+    color: #94a3b8;
+    color: var(--muted-foreground, #94a3b8);
+    background: transparent;
+}
+
+.driver-popover.driverjs-theme button.driver-popover-close-btn:hover {
+    color: #ef4444;
+    /* Red-500 */
+    background: rgba(239, 68, 68, 0.1);
+}
+
+/* Arrow / Popover Tip */
+.driver-popover.driverjs-theme .driver-popover-arrow-side-left.driver-popover-arrow {
+    border-left-color: var(--card, #ffffff);
+}
+
+.driver-popover.driverjs-theme .driver-popover-arrow-side-right.driver-popover-arrow {
+    border-right-color: var(--card, #ffffff);
+}
+
+.driver-popover.driverjs-theme .driver-popover-arrow-side-top.driver-popover-arrow {
+    border-top-color: var(--card, #ffffff);
+}
+
+.driver-popover.driverjs-theme .driver-popover-arrow-side-bottom.driver-popover-arrow {
+    border-bottom-color: var(--card, #ffffff);
+}

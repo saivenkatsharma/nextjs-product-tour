@@ -1,0 +1,18 @@
+{
+    "name": "nextjs-product-tour",
+    "version": "1.0.0",
+    "description": "A reusable, automated product tour for Next.js applications using Driver.js",
+    "main": "src/use-product-tour.tsx",
+    "license": "MIT",
+    "dependencies": {
+        "driver.js": "^1.0.0",
+        "canvas-confetti": "^1.6.0",
+        "lucide-react": "^0.263.1",
+        "framer-motion": "^10.0.0"
+    },
+    "peerDependencies": {
+        "next": ">=13.0.0",
+        "react": ">=18.0.0",
+        "react-dom": ">=18.0.0"
+    }
+}
